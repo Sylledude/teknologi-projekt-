@@ -1,0 +1,63 @@
+
+body {
+  background: #5f668e;
+  font-family: Arial, sans-serif;
+  padding: 40px;
+  color: #1a0545;
+}
+
+h1 {
+  color: #ff0000;
+}
+
+button {
+  background: #5f668e;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #5f668e;
+}
+.nav ul {
+  display: flex; /* desktop default */
+  gap: 20px;
+}
+
+.nav.active ul {
+  display: block; /* mobile menu when active */
+  position: absolute;
+  background: #fff;
+  top: 60px;
+  right: 20px;
+  padding: 10px;
+  border-radius: 8px;
+
+}
+/* make post images smaller and centered */
+.posts .post img,
+.post img,
+.post-header-img {
+  display: block;
+  width: 100%;
+  max-width: 350px;    /* change this to 250px or 300px if you want smaller */
+  height: auto !important;
+  object-fit: cover;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+
+/* responsive tweak so very small screens still look ok */
+@media (max-width: 480px) {
+  .posts .post img,
+  .post img,
+  .post-header-img {
+    max-width: 90%;
+  }
+}
+
